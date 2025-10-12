@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>please Sign In!</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: darkgreen;
+    background-image: url("https://images.unsplash.com/photo-1588597989061-b60ad0eefdbf?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cG91bHRyeXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600");
+    
+    }
+
+    .signin-container {
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(10,20,30,0.8);
+      width: 100%;
+      max-width: 400px;
+    }
+    .signin-container h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      text-decoration: chartreuse;
+    }
+
+    .signin-container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .form-group input[type="email"],
+    .form-group input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .form-group input[type="checkbox"] {
+      margin-right: 5px;
+    }
+
+    .form-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .form-actions button {
+      background-color: #007BFF;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .form-actions button:hover {
+      background-color: #0056b3;
+    }
+
+    .form-actions a {
+      font-size: 0.9em;
+      color: #007BFF;
+      text-decoration: none;
+    }
+
+    .form-actions a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="signin-container">
+    <h1>welcome to technestus poultry farm</h1>
+    <h2>please Sign In!</h2>
+    <form action="/login" method="POST">
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required />
+      </div>
+      <div class="form-group">
+        <label>
+          <input type="checkbox" name="remember" />
+          Remember Me
+        </label>
+      </div>
+      <div class="form-actions">
+        <button type="submit">Sign In</button>
+        <a href="/forgot-password">Forgot Password?</a>
+        
+      </div>
+    </form>
+  </div>
+</body>
+</html>
